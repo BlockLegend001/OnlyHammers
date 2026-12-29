@@ -1,0 +1,44 @@
+[29dic2026 19:36:11.408] [main/INFO] [net.neoforged.fml.startup.Entrypoint/]: JVM Uptime at startup: 226ms
+[29dic2026 19:36:11.432] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]: Starting FancyModLoader version 13.0.0 (CLIENT in DEV)
+[29dic2026 19:36:11.433] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]: Game directory: D:\Programmazione\Mod\Only Hammers\MULTILOADER\26.4\neoforge\runs\data
+[29dic2026 19:36:11.531] [main/INFO] [net.neoforged.fml.loading.EarlyServiceDiscovery/]: Found 2 early service jars (out of 107) in 41ms
+[29dic2026 19:36:11.532] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]: Loading FML Early Services:
+[29dic2026 19:36:11.534] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]:  - C:/Users/rosar/.gradle/caches/modules-2/files-2.1/net.neoforged.fancymodloader/earlydisplay/13.0.0/ffb56e6a27fdaef76c8e70b3f1a679bd0eece2a4/earlydisplay-13.0.0.jar
+[29dic2026 19:36:11.535] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]:  - C:/Users/rosar/.gradle/caches/modules-2/files-2.1/net.neoforged.fancymodloader/loader/13.0.0/172f9e53ad657b575a09c6b67fb97f86ee01347b/loader-13.0.0.jar
+[29dic2026 19:36:11.543] [main/INFO] [net.neoforged.fml.loading.ImmediateWindowHandler/]: Not loading early display in headless mode.
+[29dic2026 19:36:11.605] [main/INFO] [net.neoforged.fml.loading.moddiscovery.locators.GameLocator/]: Detected a joined NeoForge and Minecraft configuration. Applying filtering...
+[29dic2026 19:36:11.741] [main/INFO] [net.neoforged.fml.loading.moddiscovery.locators.InDevFolderLocator/CORE]: Got mod coordinates onlyhammers%%D:\Programmazione\Mod\Only Hammers\MULTILOADER\26.4\neoforge\build\classes\java\main;onlyhammers%%D:\Programmazione\Mod\Only Hammers\MULTILOADER\26.4\neoforge\build\resources\main from env
+[29dic2026 19:36:11.930] [main/INFO] [net.neoforged.fml.loading.moddiscovery.locators.JarInJarDependencyLocator/]: Found 2 dependencies adding them to mods collection
+[29dic2026 19:36:11.933] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/]: 
+     Mod List:
+		Name Version (Mod Id)
+
+		Minecraft 26.4 (minecraft)
+		NeoForge 26.4.0.21-beta (neoforge)
+		OnlyHammers 26.4-0.1 (onlyhammers)
+[29dic2026 19:36:12.136] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=file:/C:/Users/rosar/.gradle/caches/modules-2/files-2.1/net.fabricmc/sponge-mixin/0.17.5+mixin.0.8.7/cef8519a91129d0c21fa03bb9378f0e8ca810e5/sponge-mixin-0.17.5+mixin.0.8.7.jar Service=FML Env=CLIENT
+[29dic2026 19:36:12.159] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]: Loading FML Plugins:
+[29dic2026 19:36:12.160] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]:  - C:/Users/rosar/.gradle/caches/modules-2/files-2.1/net.neoforged/neoforge/26.4.0.21-beta/5722fb0e099351671ae7e4f7a1c4414ad69a3e1/neoforge-26.4.0.21-beta-universal.jar > net.neoforged.neoforge-coremods-26.4.0.21-beta.jar
+[29dic2026 19:36:12.252] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]: Building game content classloader:
+ - minecraft (composite(filtered(jar(D:/Programmazione/Mod/Only Hammers/MULTILOADER/26.4/neoforge/build/moddev/artifacts/minecraft-patched-26.4.0.21-beta.jar)), filtered(jar(D:/Programmazione/Mod/Only Hammers/MULTILOADER/26.4/neoforge/build/moddev/artifacts/minecraft-patched-26.4.0.21-beta.jar))))
+ - mixinextras.neoforge (jar(C:/Users/rosar/.gradle/caches/modules-2/files-2.1/net.neoforged/neoforge/26.4.0.21-beta/5722fb0e099351671ae7e4f7a1c4414ad69a3e1/neoforge-26.4.0.21-beta-universal.jar > mixinextras-neoforge-0.5.5.jar))
+ - neoforge (composite(filtered(jar(C:/Users/rosar/.gradle/caches/modules-2/files-2.1/net.neoforged/neoforge/26.4.0.21-beta/5722fb0e099351671ae7e4f7a1c4414ad69a3e1/neoforge-26.4.0.21-beta-universal.jar))))
+ - net.neoforged.fml.generated (empty(VirtualJar/net.neoforged.fml.generated))
+ - onlyhammers (composite(folder(D:/Programmazione/Mod/Only Hammers/MULTILOADER/26.4/neoforge/build/classes/java/main), folder(D:/Programmazione/Mod/Only Hammers/MULTILOADER/26.4/neoforge/build/resources/main)))
+[29dic2026 19:36:12.268] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]: Built game content classloader in 30ms
+[29dic2026 19:36:12.804] [main/INFO] [MixinExtras|Service/]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.5).
+[29dic2026 19:36:17.839] [main/INFO] [net.neoforged.neoforge.data.loading.DatagenModLoader/]: Initializing Data Gatherer for mods [onlyhammers]
+[29dic2026 19:36:18.119] [modloading-worker-0/INFO] [OnlyHammers/]: OnlyHammers Loaded!
+[29dic2026 19:36:18.138] [modloading-worker-1/INFO] [net.neoforged.neoforge.common.NeoForgeMod/NEOFORGE-MOD]: NeoForge mod loading, version 26.4.0.21-beta, for MC 26.4
+[29dic2026 19:36:18.993] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: onlyhammers-global/Registries for Reloadable (onlyhammers[0]): [onlyhammers]
+[29dic2026 19:36:19.657] [main/INFO] [net.minecraft.data.DataGenerator/]: onlyhammers-global/Registries for Reloadable (onlyhammers[0]): [onlyhammers] finished after 662 ms
+[29dic2026 19:36:19.657] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: onlyhammers-global/Tags for minecraft:block
+[29dic2026 19:36:19.658] [main/INFO] [net.minecraft.data.DataGenerator/]: onlyhammers-global/Tags for minecraft:block finished after 0 ms
+[29dic2026 19:36:19.658] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: onlyhammers-global/Tags for minecraft:item
+[29dic2026 19:36:19.672] [main/INFO] [net.minecraft.data.DataGenerator/]: onlyhammers-global/Tags for minecraft:item finished after 13 ms
+[29dic2026 19:36:19.672] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: onlyhammers-global/Model Definitions
+[29dic2026 19:36:19.714] [main/INFO] [net.minecraft.data.DataGenerator/]: onlyhammers-global/Model Definitions finished after 41 ms
+[29dic2026 19:36:19.714] [main/INFO] [net.minecraft.data.DataGenerator/]: All providers took: 721 ms
+[29dic2026 19:36:19.722] [main/INFO] [net.minecraft.data.HashCache/]: Caching: total files: 67, old count: 0, new count: 67, removed stale: 0, written: 67
+[29dic2026 19:36:19.723] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]: Closing FML Loader 3db95f29
+[29dic2026 19:36:19.723] [main/INFO] [net.neoforged.fml.ModLoader/]: Clearing ModLoader

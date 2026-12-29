@@ -1,0 +1,3 @@
+/gamemode creative
+/recipe give Dev *
+/gamemode survival

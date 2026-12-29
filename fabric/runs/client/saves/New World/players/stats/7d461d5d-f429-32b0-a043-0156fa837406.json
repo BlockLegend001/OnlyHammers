@@ -1,0 +1,29 @@
+{
+  "stats": {
+    "minecraft:custom": {
+      "minecraft:interact_with_crafting_table": 1,
+      "minecraft:time_since_rest": 642,
+      "minecraft:walk_one_cm": 142,
+      "minecraft:total_world_time": 680,
+      "minecraft:crouch_one_cm": 14,
+      "minecraft:sneak_time": 42,
+      "minecraft:play_time": 642,
+      "minecraft:time_since_death": 642
+    },
+    "minecraft:picked_up": {
+      "minecraft:dirt": 3,
+      "minecraft:cobblestone": 11
+    },
+    "minecraft:mined": {
+      "minecraft:dirt": 2,
+      "minecraft:coal_ore": 3,
+      "minecraft:grass_block": 1,
+      "minecraft:stone": 16
+    },
+    "minecraft:used": {
+      "onlyhammers:stone_hammer": 22,
+      "minecraft:crafting_table": 1
+    }
+  },
+  "DataVersion": 5136
+}

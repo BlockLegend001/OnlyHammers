@@ -1,0 +1,2 @@
+/recipe give Player982 *
+/gamemode survival

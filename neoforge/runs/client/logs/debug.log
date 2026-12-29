@@ -1,0 +1,152 @@
+[29dic2026 19:36:32.758] [main/INFO] [net.neoforged.fml.startup.Entrypoint/]: JVM Uptime at startup: 129ms
+[29dic2026 19:36:32.772] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]: Starting FancyModLoader version 13.0.0 (CLIENT in DEV)
+[29dic2026 19:36:32.772] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]: Game directory: D:\Programmazione\Mod\Only Hammers\MULTILOADER\26.4\neoforge\runs\client
+[29dic2026 19:36:32.830] [main/INFO] [net.neoforged.fml.loading.EarlyServiceDiscovery/]: Found 2 early service jars (out of 107) in 22ms
+[29dic2026 19:36:32.831] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]: Loading FML Early Services:
+[29dic2026 19:36:32.831] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]:  - C:/Users/rosar/.gradle/caches/modules-2/files-2.1/net.neoforged.fancymodloader/earlydisplay/13.0.0/ffb56e6a27fdaef76c8e70b3f1a679bd0eece2a4/earlydisplay-13.0.0.jar
+[29dic2026 19:36:32.832] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]:  - C:/Users/rosar/.gradle/caches/modules-2/files-2.1/net.neoforged.fancymodloader/loader/13.0.0/172f9e53ad657b575a09c6b67fb97f86ee01347b/loader-13.0.0.jar
+[29dic2026 19:36:32.837] [main/INFO] [net.neoforged.fml.loading.ImmediateWindowHandler/]: Loading ImmediateWindowProvider fmlearlywindow
+[29dic2026 19:36:33.664] [main/INFO] [net.neoforged.fml.earlydisplay.render.backend.opengl.GlRenderer/]: GL info: Intel(R) UHD Graphics GL version 3.3.0 - Build 32.0.101.5972, Intel
+[29dic2026 19:36:33.918] [ForkJoinPool.commonPool-worker-2/INFO] [net.neoforged.fml.loading.moddiscovery.locators.GameLocator/]: Detected a joined NeoForge and Minecraft configuration. Applying filtering...
+[29dic2026 19:36:34.079] [ForkJoinPool.commonPool-worker-2/INFO] [net.neoforged.fml.loading.moddiscovery.locators.InDevFolderLocator/CORE]: Got mod coordinates onlyhammers%%D:\Programmazione\Mod\Only Hammers\MULTILOADER\26.4\neoforge\build\classes\java\main;onlyhammers%%D:\Programmazione\Mod\Only Hammers\MULTILOADER\26.4\neoforge\build\resources\main from env
+[29dic2026 19:36:34.400] [ForkJoinPool.commonPool-worker-2/INFO] [net.neoforged.fml.loading.moddiscovery.locators.JarInJarDependencyLocator/]: Found 2 dependencies adding them to mods collection
+[29dic2026 19:36:34.404] [ForkJoinPool.commonPool-worker-2/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/]: 
+     Mod List:
+		Name Version (Mod Id)
+
+		Minecraft 26.4 (minecraft)
+		NeoForge 26.4.0.21-beta (neoforge)
+		OnlyHammers 26.4-0.1 (onlyhammers)
+[29dic2026 19:36:35.347] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=file:/C:/Users/rosar/.gradle/caches/modules-2/files-2.1/net.fabricmc/sponge-mixin/0.17.5+mixin.0.8.7/cef8519a91129d0c21fa03bb9378f0e8ca810e5/sponge-mixin-0.17.5+mixin.0.8.7.jar Service=FML Env=CLIENT
+[29dic2026 19:36:35.495] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]: Loading FML Plugins:
+[29dic2026 19:36:35.499] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]:  - C:/Users/rosar/.gradle/caches/modules-2/files-2.1/net.neoforged/neoforge/26.4.0.21-beta/5722fb0e099351671ae7e4f7a1c4414ad69a3e1/neoforge-26.4.0.21-beta-universal.jar > net.neoforged.neoforge-coremods-26.4.0.21-beta.jar
+[29dic2026 19:36:35.754] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]: Building game content classloader:
+ - minecraft (composite(filtered(jar(D:/Programmazione/Mod/Only Hammers/MULTILOADER/26.4/neoforge/build/moddev/artifacts/minecraft-patched-26.4.0.21-beta.jar)), filtered(jar(D:/Programmazione/Mod/Only Hammers/MULTILOADER/26.4/neoforge/build/moddev/artifacts/minecraft-patched-26.4.0.21-beta.jar))))
+ - mixinextras.neoforge (jar(C:/Users/rosar/.gradle/caches/modules-2/files-2.1/net.neoforged/neoforge/26.4.0.21-beta/5722fb0e099351671ae7e4f7a1c4414ad69a3e1/neoforge-26.4.0.21-beta-universal.jar > mixinextras-neoforge-0.5.5.jar))
+ - neoforge (composite(filtered(jar(C:/Users/rosar/.gradle/caches/modules-2/files-2.1/net.neoforged/neoforge/26.4.0.21-beta/5722fb0e099351671ae7e4f7a1c4414ad69a3e1/neoforge-26.4.0.21-beta-universal.jar))))
+ - net.neoforged.fml.generated (empty(VirtualJar/net.neoforged.fml.generated))
+ - onlyhammers (composite(folder(D:/Programmazione/Mod/Only Hammers/MULTILOADER/26.4/neoforge/build/classes/java/main), folder(D:/Programmazione/Mod/Only Hammers/MULTILOADER/26.4/neoforge/build/resources/main)))
+[29dic2026 19:36:35.781] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]: Built game content classloader in 40ms
+[29dic2026 19:36:39.413] [pool-8-thread-1/INFO] [MixinExtras|Service/]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.5).
+[29dic2026 19:36:40.343] [Datafixer Bootstrap #0/INFO] [com.mojang.datafixers.DataFixerBuilder/]: 315 Datafixer optimizations took 2031 milliseconds
+[29dic2026 19:36:50.482] [main/WARN] [net.minecraft.commands.ParseBox/]: Ambiguity between arguments [teleport, location] and [teleport, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
+[29dic2026 19:36:50.487] [main/WARN] [net.minecraft.commands.ParseBox/]: Ambiguity between arguments [teleport, location] and [teleport, targets] with inputs: [0.1 -0.5 .9, 0 0 0]
+[29dic2026 19:36:50.492] [main/WARN] [net.minecraft.commands.ParseBox/]: Ambiguity between arguments [teleport, destination] and [teleport, targets] with inputs: [Player, 0123, @e, dd12be42-52a9-4a91-a8a1-11c01849e498, @e[type=creeper]]
+[29dic2026 19:36:50.496] [main/WARN] [net.minecraft.commands.ParseBox/]: Ambiguity between arguments [teleport, targets] and [teleport, destination] with inputs: [Player, 0123, dd12be42-52a9-4a91-a8a1-11c01849e498]
+[29dic2026 19:36:50.498] [main/WARN] [net.minecraft.commands.ParseBox/]: Ambiguity between arguments [teleport, targets, location] and [teleport, targets, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
+[29dic2026 19:36:50.503] [main/WARN] [net.minecraft.commands.ParseBox/]: Ambiguity between arguments [time, set, time] and [time, set, timemarker] with inputs: [0, 0s, 0d, 0t]
+[29dic2026 19:36:50.506] [main/WARN] [net.minecraft.commands.ParseBox/]: Ambiguity between arguments [time, set, timemarker] and [time, set, time] with inputs: [012]
+[29dic2026 19:36:50.509] [main/WARN] [net.minecraft.commands.ParseBox/]: Ambiguity between arguments [time, of, clock, set, time] and [time, of, clock, set, timemarker] with inputs: [0, 0s, 0d, 0t]
+[29dic2026 19:36:50.512] [main/WARN] [net.minecraft.commands.ParseBox/]: Ambiguity between arguments [time, of, clock, set, timemarker] and [time, of, clock, set, time] with inputs: [012]
+[29dic2026 19:36:50.634] [modloading-worker-0/INFO] [OnlyHammers/]: OnlyHammers Loaded!
+[29dic2026 19:36:50.664] [modloading-worker-1/INFO] [net.neoforged.neoforge.common.NeoForgeMod/NEOFORGE-MOD]: NeoForge mod loading, version 26.4.0.21-beta, for MC 26.4
+[29dic2026 19:36:51.633] [Render thread/INFO] [com.mojang.authlib.services.MinecraftServicesDiscoveryService/]: Environment: Environment[discoveryUrl=https://discovery.minecraftservices.com/minecraft/client, name=PROD]
+[29dic2026 19:36:51.690] [Render thread/INFO] [net.minecraft.client.Minecraft/]: Setting user: Dev
+[29dic2026 19:36:51.878] [Render thread/INFO] [net.minecraft.client.Minecraft/]: Backend library: LWJGL version 3.4.3+4
+[29dic2026 19:36:52.311] [Render thread/ERROR] [com.mojang.renderpearl.backend.vulkan.VulkanDebug$Enabled/]: loader_get_json: Failed to open JSON file C:\Program Files (x86)\Epic Games\Epic Online Services\managedArtifacts\98bc04bc842e4906993fd6d6644ffb8d\EOSOverlayVkLayer-Win64.json
+	TRANSFORMER/minecraft@26.4/com.mojang.renderpearl.backend.vulkan.VulkanInstance.<init>(VulkanInstance.java:96)
+	TRANSFORMER/minecraft@26.4/com.mojang.renderpearl.backend.vulkan.VulkanBackend.createDevice(VulkanBackend.java:161)
+	TRANSFORMER/minecraft@26.4/net.minecraft.client.Minecraft.<init>(Minecraft.java:490)
+	TRANSFORMER/minecraft@26.4/net.minecraft.client.main.Main.main(Main.java:285)
+	net.neoforged.fml.startup.Client.main(Client.java:19)
+[29dic2026 19:36:52.510] [Render thread/INFO] [com.mojang.renderpearl.backend.vulkan.VulkanBackend/]: Preferring discrete GPU: NVIDIA GeForce RTX 4050 Laptop GPU
+[29dic2026 19:36:52.513] [Render thread/INFO] [com.mojang.renderpearl.backend.vulkan.VulkanBackend/]: Enabling optional FeatureSet [Wireframe]
+[29dic2026 19:36:52.514] [Render thread/INFO] [com.mojang.renderpearl.backend.vulkan.VulkanBackend/]: Enabling optional FeatureSet [EXT MultiDraw]
+[29dic2026 19:36:52.514] [Render thread/INFO] [com.mojang.renderpearl.backend.vulkan.VulkanBackend/]: Enabling optional FeatureSet [Calibrated Timestamps]
+[29dic2026 19:36:52.514] [Render thread/INFO] [com.mojang.renderpearl.backend.vulkan.VulkanBackend/]: Enabling optional FeatureSet [AMD Buffer Marker]
+[29dic2026 19:36:52.515] [Render thread/INFO] [com.mojang.renderpearl.backend.vulkan.VulkanBackend/]: Optional FeatureSet [NV Diagnostic Checkpoint] supported but device condition failed and will not be enabled
+[29dic2026 19:36:52.515] [Render thread/INFO] [com.mojang.renderpearl.backend.vulkan.VulkanBackend/]: Enabling optional FeatureSet [DXGI Surface]
+[29dic2026 19:36:52.783] [Render thread/INFO] [net.minecraft.client.Minecraft/]: Using graphics backend Vulkan, using drivers: 1.4.357 NVIDIA 621.24
+[29dic2026 19:36:52.784] [Render thread/INFO] [net.minecraft.client.Minecraft/]: Using graphics device: NVIDIA GeForce RTX 4050 Laptop GPU (NVIDIA)
+[29dic2026 19:36:52.784] [Render thread/INFO] [net.minecraft.client.Minecraft/]: Using graphics device extensions: VK_EXT_calibrated_timestamps (D), VK_KHR_synchronization2 (D), VK_KHR_external_memory_win32 (D), VK_EXT_multi_draw (D), VK_AMD_buffer_marker (D), VK_EXT_vertex_attribute_divisor (D), VK_KHR_win32_surface (I), VK_KHR_swapchain (D), VK_KHR_surface (I), VK_KHR_external_semaphore_win32 (D), VK_EXT_debug_utils (I)
+[29dic2026 19:36:52.802] [Render thread/INFO] [com.mojang.blaze3d.platform.Window/]: Created window using SDL video driver: windows
+[29dic2026 19:36:54.913] [modloading-worker-1/INFO] [net.neoforged.neoforge.common.VersionChecker/]: No mods enabled for version check
+[29dic2026 19:36:55.064] [Render thread/INFO] [net.minecraft.server.packs.resources.ReloadableResourceManager/]: Reloading ResourceManager: vanilla, vanilla, mod_resources, mod/onlyhammers, mod/neoforge
+[29dic2026 19:36:56.042] [resourceLoad/INFO] [net.minecraft.client.gui.font.providers.UnihexProvider/]: Found unifont_pua-17.0.01.hex, loading
+[29dic2026 19:36:56.060] [resourceLoad/INFO] [net.minecraft.client.gui.font.providers.UnihexProvider/]: Found unifont_all_no_pua-17.0.01.hex, loading
+[29dic2026 19:36:56.621] [resourceLoad/INFO] [net.minecraft.client.gui.font.providers.UnihexProvider/]: Found unifont_jp_patch-17.0.01.hex, loading
+[29dic2026 19:37:02.296] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/SOUNDS]: Unable to play unknown or empty soundEvent: minecraft:music.menu
+[29dic2026 19:37:04.878] [Render thread/INFO] [com.mojang.blaze3d.audio.Library/]: OpenAL initialized on device OpenAL Soft on SteelSeries Sonar - Gaming (SteelSeries Sonar Virtual Audio Device)
+[29dic2026 19:37:04.884] [Render thread/INFO] [net.minecraft.client.sounds.SoundEngine/SOUNDS]: Sound engine started
+[29dic2026 19:37:04.885] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x256x0 minecraft:textures/atlas/particles.png-atlas
+[29dic2026 19:37:04.920] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 256x128x0 minecraft:textures/atlas/celestials.png-atlas
+[29dic2026 19:37:04.922] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 128x128x0 minecraft:textures/atlas/decorated_pot.png-atlas
+[29dic2026 19:37:04.924] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x256x0 minecraft:textures/atlas/paintings.png-atlas
+[29dic2026 19:37:04.927] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 1024x512x0 minecraft:textures/atlas/shield_patterns.png-atlas
+[29dic2026 19:37:04.930] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 1024x512x0 minecraft:textures/atlas/banner_patterns.png-atlas
+[29dic2026 19:37:04.933] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 2048x2048x4 minecraft:textures/atlas/blocks.png-atlas
+[29dic2026 19:37:05.168] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 1024x512x0 minecraft:textures/atlas/items.png-atlas
+[29dic2026 19:37:05.183] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 1024x1024x0 minecraft:textures/atlas/gui.png-atlas
+[29dic2026 19:37:05.196] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 128x64x0 minecraft:textures/atlas/map_decorations.png-atlas
+[29dic2026 19:37:05.202] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x512x0 minecraft:textures/atlas/chest.png-atlas
+[29dic2026 19:37:05.204] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x512x0 minecraft:textures/atlas/shulker_boxes.png-atlas
+[29dic2026 19:37:05.368] [Render thread/INFO] [net.neoforged.neoforge.client.entity.animation.json.AnimationLoader/]: Loaded 0 entity animations
+[29dic2026 19:38:03.362] [Render thread/WARN] [net.neoforged.neoforge.common.CommonHooks/WP]: The following mods have version differences that were not resolved:
+onlyexcavators (version 26.4-0.1 -> MISSING)
+Things may not work well.
+[29dic2026 19:38:04.134] [Worker-Main-5/INFO] [net.minecraft.advancements.AdvancementTree/]: Loaded 1930 advancements
+[29dic2026 19:38:04.255] [Render thread/INFO] [net.neoforged.neoforge.common.crafting.RecipePriorityManager/]: Loaded 0 recipe priority overrides
+[29dic2026 19:38:04.383] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Starting integrated minecraft server version 26.4
+[29dic2026 19:38:04.819] [Server thread/INFO] [net.minecraft.server.level.progress.LoggingLevelLoadListener/]: Loading 0 persistent chunks...
+[29dic2026 19:38:04.831] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[New World]'/minecraft:overworld
+[29dic2026 19:38:04.853] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_nether
+[29dic2026 19:38:04.862] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_end
+[29dic2026 19:38:04.894] [Server thread/INFO] [net.neoforged.neoforge.server.permission.PermissionAPI/]: Successfully initialized permission handler neoforge:default_handler
+[29dic2026 19:38:05.469] [Server thread/INFO] [net.minecraft.server.level.progress.LoggingLevelLoadListener/]: Loading 49 chunks for player spawn...
+[29dic2026 19:38:05.470] [Server thread/INFO] [net.minecraft.server.level.progress.LoggingLevelLoadListener/]: Preparing spawn area: 16%
+[29dic2026 19:38:05.495] [Server thread/INFO] [net.minecraft.server.level.progress.LoggingLevelLoadListener/]: Preparing spawn area: 16%
+[29dic2026 19:38:05.652] [Server thread/INFO] [net.minecraft.server.level.progress.LoggingLevelLoadListener/]: Time elapsed: 833 ms
+[29dic2026 19:38:05.936] [Server thread/INFO] [net.minecraft.server.players.PlayerList/]: Dev[local:E:68ee37ff] logged in with entity id 69 at (23.459894492803787, 68.0, -45.85169851706561)
+[29dic2026 19:38:05.996] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: System chat: Dev joined the game
+[29dic2026 19:38:06.026] [Server thread/WARN] [net.minecraft.server.network.config.PrepareSpawnTask/]: [net.minecraft.server.network.config.PrepareSpawnTask] Serialization errors:
+ServerPlayer['Dev'/69, l='ServerLevel[New World]', x=23.46, y=68.00, z=-45.85]: [Warning] Failed to decode value '{Slot:0b,count:1,id:"onlyexcavators:gold_excavator"}' from field 'Inventory' at index 0': Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: onlyexcavators:gold_excavator
+[29dic2026 19:38:06.099] [Render thread/WARN] [net.minecraft.client.multiplayer.ClientPacketListener/]: Ignoring chat session from Dev due to missing Services public key
+[29dic2026 19:38:06.164] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Changing view distance to 16, from 10
+[29dic2026 19:38:06.168] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Changing simulation distance to 12, from 0
+[29dic2026 19:38:06.180] [Render thread/WARN] [net.minecraft.client.renderer.ShaderManager/]: Requested post effect does not exist: minecraft:end_of_frame
+[29dic2026 19:38:06.235] [Render thread/INFO] [net.minecraft.client.renderer.DynamicGpuDataStorageMapped/]: Resizing Dynamic Transforms UBO, capacity limit of 2 reached during a single frame. New capacity will be 4.
+[29dic2026 19:38:06.240] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Loaded 2 advancements
+[29dic2026 19:38:06.345] [Render thread/INFO] [net.minecraft.client.renderer.DynamicGpuDataStorageMapped/]: Resizing Dynamic Transforms UBO, capacity limit of 4 reached during a single frame. New capacity will be 8.
+[29dic2026 19:38:06.386] [Render thread/INFO] [net.minecraft.client.renderer.DynamicGpuDataStorageMapped/]: Resizing Dynamic Transforms UBO, capacity limit of 8 reached during a single frame. New capacity will be 16.
+[29dic2026 19:38:06.673] [Render thread/INFO] [net.minecraft.client.renderer.DynamicGpuDataStorageMapped/]: Resizing Chunk Sections Command Buffer, capacity limit of 2 reached during a single frame. New capacity will be 4.
+[29dic2026 19:38:06.674] [Render thread/INFO] [net.minecraft.client.renderer.DynamicGpuDataStorageNonMapped/]: Resizing Chunk Sections Instanced, capacity limit of 2 reached during a single frame. New capacity will be 4.
+[29dic2026 19:38:06.710] [Render thread/INFO] [net.minecraft.client.renderer.DynamicGpuDataStorageMapped/]: Resizing Chunk Sections Command Buffer, capacity limit of 4 reached during a single frame. New capacity will be 16.
+[29dic2026 19:38:06.710] [Render thread/INFO] [net.minecraft.client.renderer.DynamicGpuDataStorageNonMapped/]: Resizing Chunk Sections Instanced, capacity limit of 4 reached during a single frame. New capacity will be 16.
+[29dic2026 19:38:06.733] [Render thread/INFO] [net.minecraft.client.renderer.DynamicGpuDataStorageMapped/]: Resizing Chunk Sections Command Buffer, capacity limit of 16 reached during a single frame. New capacity will be 32.
+[29dic2026 19:38:06.734] [Render thread/INFO] [net.minecraft.client.renderer.DynamicGpuDataStorageNonMapped/]: Resizing Chunk Sections Instanced, capacity limit of 16 reached during a single frame. New capacity will be 32.
+[29dic2026 19:38:06.812] [Render thread/INFO] [net.minecraft.client.renderer.DynamicGpuDataStorageMapped/]: Resizing Chunk Sections Command Buffer, capacity limit of 32 reached during a single frame. New capacity will be 64.
+[29dic2026 19:38:06.813] [Render thread/INFO] [net.minecraft.client.renderer.DynamicGpuDataStorageNonMapped/]: Resizing Chunk Sections Instanced, capacity limit of 32 reached during a single frame. New capacity will be 64.
+[29dic2026 19:38:06.872] [Render thread/INFO] [net.minecraft.client.renderer.DynamicGpuDataStorageMapped/]: Resizing Chunk Sections Command Buffer, capacity limit of 64 reached during a single frame. New capacity will be 128.
+[29dic2026 19:38:06.872] [Render thread/INFO] [net.minecraft.client.renderer.DynamicGpuDataStorageNonMapped/]: Resizing Chunk Sections Instanced, capacity limit of 64 reached during a single frame. New capacity will be 128.
+[29dic2026 19:38:06.996] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Saving and pausing game...
+[29dic2026 19:38:07.019] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[New World]'/minecraft:overworld
+[29dic2026 19:38:07.054] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_nether
+[29dic2026 19:38:07.055] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_end
+[29dic2026 19:38:09.804] [Render thread/INFO] [net.minecraft.client.renderer.DynamicGpuDataStorageMapped/]: Resizing Chunk Sections Command Buffer, capacity limit of 128 reached during a single frame. New capacity will be 256.
+[29dic2026 19:38:09.804] [Render thread/INFO] [net.minecraft.client.renderer.DynamicGpuDataStorageNonMapped/]: Resizing Chunk Sections Instanced, capacity limit of 128 reached during a single frame. New capacity will be 256.
+[29dic2026 19:38:13.568] [Render thread/INFO] [net.minecraft.client.renderer.DynamicGpuDataStorageMapped/]: Resizing Chunk Sections Command Buffer, capacity limit of 256 reached during a single frame. New capacity will be 512.
+[29dic2026 19:38:13.568] [Render thread/INFO] [net.minecraft.client.renderer.DynamicGpuDataStorageNonMapped/]: Resizing Chunk Sections Instanced, capacity limit of 256 reached during a single frame. New capacity will be 512.
+[29dic2026 19:38:13.737] [Render thread/INFO] [net.minecraft.client.renderer.DynamicGpuDataStorageMapped/]: Resizing Chunk Sections Command Buffer, capacity limit of 512 reached during a single frame. New capacity will be 1024.
+[29dic2026 19:38:13.737] [Render thread/INFO] [net.minecraft.client.renderer.DynamicGpuDataStorageNonMapped/]: Resizing Chunk Sections Instanced, capacity limit of 512 reached during a single frame. New capacity will be 1024.
+[29dic2026 19:38:18.140] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: System chat: [Dev: Unlocked 1808 recipe(s) for Dev]
+[29dic2026 19:38:18.203] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Unlocked 1808 recipe(s) for Dev
+[29dic2026 19:38:18.208] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Loaded 1803 advancements
+[29dic2026 19:38:20.320] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Loaded 1806 advancements
+[29dic2026 19:38:21.083] [Render thread/INFO] [net.minecraft.client.renderer.DynamicGpuDataStorageMapped/]: Resizing Chunk Sections Command Buffer, capacity limit of 1024 reached during a single frame. New capacity will be 2048.
+[29dic2026 19:38:21.084] [Render thread/INFO] [net.minecraft.client.renderer.DynamicGpuDataStorageNonMapped/]: Resizing Chunk Sections Instanced, capacity limit of 1024 reached during a single frame. New capacity will be 2048.
+[29dic2026 19:38:26.745] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Saving and pausing game...
+[29dic2026 19:38:26.785] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[New World]'/minecraft:overworld
+[29dic2026 19:38:26.810] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_nether
+[29dic2026 19:38:26.811] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_end
+[29dic2026 19:38:27.195] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Saving and pausing game...
+[29dic2026 19:38:27.224] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[New World]'/minecraft:overworld
+[29dic2026 19:38:27.241] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_nether
+[29dic2026 19:38:27.242] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_end
+[29dic2026 19:38:37.440] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: System chat: [Dev: Set own game mode to Survival Mode]
+[29dic2026 19:38:37.446] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Set own game mode to Survival Mode
+[29dic2026 19:38:41.557] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Debug]: Advanced tooltips: shown
+[29dic2026 19:38:44.851] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: System chat: Dev has made the advancement [Stone Age]
+[29dic2026 19:38:44.859] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Dev has made the advancement [Stone Age]
+[29dic2026 19:38:44.909] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Loaded 1807 advancements
+[29dic2026 19:38:48.075] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Outline: OFF
+[29dic2026 19:38:48.375] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Outline: ON

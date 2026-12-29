@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "B": "minecraft:obsidian",
+    "S": "minecraft:stick",
+    "b": "minecraft:obsidian"
+  },
+  "pattern": [
+    " B ",
+    "bSb",
+    " S "
+  ],
+  "result": {
+    "id": "onlyhammers:obsidian_hammer"
+  }
+}
