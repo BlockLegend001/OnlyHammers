@@ -29,105 +29,104 @@ public class ModRecipeProvider extends RecipeProvider {
 
     @Override
     protected void buildRecipes() {
-        HolderGetter<Item> itemLookup = this.items;
 
         shaped(RecipeCategory.TOOLS, ModItems.WOODEN_HAMMER)
-                .pattern(" B ")
-                .pattern("BSB")
+                .pattern("BBB")
+                .pattern(" S ")
                 .pattern(" S ")
                 .define('S', Items.STICK)
                 .define('B', ItemTags.LOGS)
-                .unlockedBy(getHasName(Items.OAK_LOG), has(ItemTags.LOGS))
-                .save(this.output);
+                .unlockedBy("has_logs", has(Items.OAK_LOG))
+                .save(output);
 
         shaped(RecipeCategory.TOOLS, ModItems.STONE_HAMMER)
-                .pattern(" B ")
-                .pattern("BSB")
+                .pattern("BCB")
+                .pattern(" S ")
                 .pattern(" S ")
                 .define('S', Items.STICK)
-                .define('B', ItemTags.STONE_CRAFTING_MATERIALS)
-                .unlockedBy(getHasName(Items.STONE), has(ItemTags.STONE_CRAFTING_MATERIALS))
-                .save(this.output);
+                .define('B', Blocks.STONE)
+                .define('C', Blocks.COBBLESTONE)
+                .unlockedBy("has_stone", has(Items.COBBLESTONE))
+                .save(output);
 
         shaped(RecipeCategory.TOOLS, ModItems.COPPER_HAMMER)
-                .pattern(" B ")
-                .pattern("bSb")
+                .pattern("bBb")
+                .pattern(" S ")
                 .pattern(" S ")
                 .define('S', Items.STICK)
                 .define('B', Items.COPPER_INGOT)
                 .define('b', Blocks.COPPER_BLOCK.weathering().unaffected())
-                .unlockedBy(getHasName(Items.COPPER_INGOT), has(Items.COPPER_INGOT))
-                .save(this.output);
+                .unlockedBy("has_copper_ingot", has(Items.COPPER_INGOT))
+                .save(output);
 
         shaped(RecipeCategory.TOOLS, ModItems.IRON_HAMMER)
-                .pattern(" B ")
-                .pattern("bSb")
+                .pattern("bBb")
+                .pattern(" S ")
                 .pattern(" S ")
                 .define('S', Items.STICK)
                 .define('B', Items.IRON_INGOT)
                 .define('b', Blocks.IRON_BLOCK)
-                .unlockedBy(getHasName(Items.IRON_INGOT), has(Items.IRON_INGOT))
-                .save(this.output);
+                .unlockedBy("has_iron_ingot", has(Items.IRON_INGOT))
+                .save(output);
 
         shaped(RecipeCategory.TOOLS, ModItems.GOLD_HAMMER)
-                .pattern(" B ")
-                .pattern("bSb")
+                .pattern("bBb")
+                .pattern(" S ")
                 .pattern(" S ")
                 .define('S', Items.STICK)
                 .define('B', Items.GOLD_INGOT)
                 .define('b', Blocks.GOLD_BLOCK)
-                .unlockedBy(getHasName(Items.GOLD_INGOT), has(Items.GOLD_INGOT))
-                .save(this.output);
+                .unlockedBy("has_gold_ingot", has(Items.GOLD_INGOT))
+                .save(output);
 
         shaped(RecipeCategory.TOOLS, ModItems.LAPIS_HAMMER)
-                .pattern(" B ")
-                .pattern("bSb")
+                .pattern("bBb")
+                .pattern(" S ")
                 .pattern(" S ")
                 .define('S', Items.STICK)
                 .define('B', Items.LAPIS_LAZULI)
                 .define('b', Blocks.LAPIS_BLOCK)
-                .unlockedBy(getHasName(Items.LAPIS_LAZULI), has(Items.LAPIS_LAZULI))
-                .save(this.output);
+                .unlockedBy("has_lapis_lazuli", has(Items.LAPIS_LAZULI))
+                .save(output);
 
         shaped(RecipeCategory.TOOLS, ModItems.REDSTONE_HAMMER)
-                .pattern(" B ")
-                .pattern("bSb")
+                .pattern("bBb")
+                .pattern(" S ")
                 .pattern(" S ")
                 .define('S', Items.STICK)
                 .define('B', Items.REDSTONE)
                 .define('b', Blocks.REDSTONE_BLOCK)
-                .unlockedBy(getHasName(Items.REDSTONE), has(Items.REDSTONE))
-                .save(this.output);
+                .unlockedBy("has_redstone", has(Items.REDSTONE))
+                .save(output);
 
         shaped(RecipeCategory.TOOLS, ModItems.DIAMOND_HAMMER)
-                .pattern(" B ")
-                .pattern("bSb")
+                .pattern("bBb")
+                .pattern(" S ")
                 .pattern(" S ")
                 .define('S', Items.STICK)
                 .define('B', Items.DIAMOND)
                 .define('b', Blocks.DIAMOND_BLOCK)
-                .unlockedBy(getHasName(Items.DIAMOND), has(Items.DIAMOND))
-                .save(this.output);
+                .unlockedBy("has_diamond", has(Items.DIAMOND))
+                .save(output);
 
         shaped(RecipeCategory.TOOLS, ModItems.EMERALD_HAMMER)
-                .pattern(" B ")
-                .pattern("bSb")
+                .pattern("bBb")
+                .pattern(" S ")
                 .pattern(" S ")
                 .define('S', Items.STICK)
                 .define('B', Items.EMERALD)
                 .define('b', Blocks.EMERALD_BLOCK)
-                .unlockedBy(getHasName(Items.EMERALD), has(Items.EMERALD))
-                .save(this.output);
+                .unlockedBy("has_emerald", has(Items.EMERALD))
+                .save(output);
 
         shaped(RecipeCategory.TOOLS, ModItems.OBSIDIAN_HAMMER)
-                .pattern(" B ")
-                .pattern("bSb")
+                .pattern("BBB")
+                .pattern(" S ")
                 .pattern(" S ")
                 .define('S', Items.STICK)
-                .define('B', Items.OBSIDIAN)
-                .define('b', Blocks.OBSIDIAN)
-                .unlockedBy(getHasName(Items.OBSIDIAN), has(Items.OBSIDIAN))
-                .save(this.output);
+                .define('B', Blocks.OBSIDIAN)
+                .unlockedBy("has_obsidian", has(Items.OBSIDIAN))
+                .save(output);
 
         SmithingTransformRecipeBuilder
                 .smithing(
@@ -137,8 +136,8 @@ public class ModRecipeProvider extends RecipeProvider {
                         RecipeCategory.TOOLS,
                         ModItems.NETHERITE_HAMMER
                 )
-                .unlocks(getHasName(Items.NETHERITE_INGOT), has(Items.NETHERITE_INGOT))
-                .save(this.output, String.valueOf(Identifier.fromNamespaceAndPath(Constants.MOD_ID, "netherite_hammer")));
+                .unlocks("has_netherite_ingot", has(Items.NETHERITE_INGOT))
+                .save(output, String.valueOf(Identifier.fromNamespaceAndPath(Constants.MOD_ID, "netherite_hammer")));
     }
 
     public static MultiRegistryBootstrap create() {

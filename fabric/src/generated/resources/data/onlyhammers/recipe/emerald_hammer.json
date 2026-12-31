@@ -7,8 +7,8 @@
     "b": "minecraft:emerald_block"
   },
   "pattern": [
-    " B ",
-    "bSb",
+    "bBb",
+    " S ",
     " S "
   ],
   "result": {

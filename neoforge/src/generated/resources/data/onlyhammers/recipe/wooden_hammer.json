@@ -6,8 +6,8 @@
     "S": "minecraft:stick"
   },
   "pattern": [
-    " B ",
-    "BSB",
+    "BBB",
+    " S ",
     " S "
   ],
   "result": {

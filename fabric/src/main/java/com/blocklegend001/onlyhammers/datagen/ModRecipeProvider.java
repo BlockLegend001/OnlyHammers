@@ -32,8 +32,8 @@ public class ModRecipeProvider extends FabricRecipeProvider  {
             public void buildRecipes() {
 
                 shaped(RecipeCategory.TOOLS, ModItems.WOODEN_HAMMER)
-                        .pattern(" B ")
-                        .pattern("BSB")
+                        .pattern("BBB")
+                        .pattern(" S ")
                         .pattern(" S ")
                         .define('S', Items.STICK)
                         .define('B', ItemTags.LOGS)
@@ -41,17 +41,18 @@ public class ModRecipeProvider extends FabricRecipeProvider  {
                         .save(output);
 
                 shaped(RecipeCategory.TOOLS, ModItems.STONE_HAMMER)
-                        .pattern(" B ")
-                        .pattern("BSB")
+                        .pattern("BCB")
+                        .pattern(" S ")
                         .pattern(" S ")
                         .define('S', Items.STICK)
-                        .define('B', ItemTags.STONE_CRAFTING_MATERIALS)
+                        .define('B', Blocks.STONE)
+                        .define('C', Blocks.COBBLESTONE)
                         .unlockedBy("has_stone", has(Items.COBBLESTONE))
                         .save(output);
 
                 shaped(RecipeCategory.TOOLS, ModItems.COPPER_HAMMER)
-                        .pattern(" B ")
-                        .pattern("bSb")
+                        .pattern("bBb")
+                        .pattern(" S ")
                         .pattern(" S ")
                         .define('S', Items.STICK)
                         .define('B', Items.COPPER_INGOT)
@@ -60,8 +61,8 @@ public class ModRecipeProvider extends FabricRecipeProvider  {
                         .save(output);
 
                 shaped(RecipeCategory.TOOLS, ModItems.IRON_HAMMER)
-                        .pattern(" B ")
-                        .pattern("bSb")
+                        .pattern("bBb")
+                        .pattern(" S ")
                         .pattern(" S ")
                         .define('S', Items.STICK)
                         .define('B', Items.IRON_INGOT)
@@ -70,8 +71,8 @@ public class ModRecipeProvider extends FabricRecipeProvider  {
                         .save(output);
 
                 shaped(RecipeCategory.TOOLS, ModItems.GOLD_HAMMER)
-                        .pattern(" B ")
-                        .pattern("bSb")
+                        .pattern("bBb")
+                        .pattern(" S ")
                         .pattern(" S ")
                         .define('S', Items.STICK)
                         .define('B', Items.GOLD_INGOT)
@@ -80,8 +81,8 @@ public class ModRecipeProvider extends FabricRecipeProvider  {
                         .save(output);
 
                 shaped(RecipeCategory.TOOLS, ModItems.LAPIS_HAMMER)
-                        .pattern(" B ")
-                        .pattern("bSb")
+                        .pattern("bBb")
+                        .pattern(" S ")
                         .pattern(" S ")
                         .define('S', Items.STICK)
                         .define('B', Items.LAPIS_LAZULI)
@@ -90,8 +91,8 @@ public class ModRecipeProvider extends FabricRecipeProvider  {
                         .save(output);
 
                 shaped(RecipeCategory.TOOLS, ModItems.REDSTONE_HAMMER)
-                        .pattern(" B ")
-                        .pattern("bSb")
+                        .pattern("bBb")
+                        .pattern(" S ")
                         .pattern(" S ")
                         .define('S', Items.STICK)
                         .define('B', Items.REDSTONE)
@@ -100,8 +101,8 @@ public class ModRecipeProvider extends FabricRecipeProvider  {
                         .save(output);
 
                 shaped(RecipeCategory.TOOLS, ModItems.DIAMOND_HAMMER)
-                        .pattern(" B ")
-                        .pattern("bSb")
+                        .pattern("bBb")
+                        .pattern(" S ")
                         .pattern(" S ")
                         .define('S', Items.STICK)
                         .define('B', Items.DIAMOND)
@@ -110,8 +111,8 @@ public class ModRecipeProvider extends FabricRecipeProvider  {
                         .save(output);
 
                 shaped(RecipeCategory.TOOLS, ModItems.EMERALD_HAMMER)
-                        .pattern(" B ")
-                        .pattern("bSb")
+                        .pattern("bBb")
+                        .pattern(" S ")
                         .pattern(" S ")
                         .define('S', Items.STICK)
                         .define('B', Items.EMERALD)
@@ -120,12 +121,11 @@ public class ModRecipeProvider extends FabricRecipeProvider  {
                         .save(output);
 
                 shaped(RecipeCategory.TOOLS, ModItems.OBSIDIAN_HAMMER)
-                        .pattern(" B ")
-                        .pattern("bSb")
+                        .pattern("BBB")
+                        .pattern(" S ")
                         .pattern(" S ")
                         .define('S', Items.STICK)
-                        .define('B', Items.OBSIDIAN)
-                        .define('b', Blocks.OBSIDIAN)
+                        .define('B', Blocks.OBSIDIAN)
                         .unlockedBy("has_obsidian", has(Items.OBSIDIAN))
                         .save(output);
 

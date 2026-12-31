@@ -3,12 +3,11 @@
   "category": "equipment",
   "key": {
     "B": "minecraft:obsidian",
-    "S": "minecraft:stick",
-    "b": "minecraft:obsidian"
+    "S": "minecraft:stick"
   },
   "pattern": [
-    " B ",
-    "bSb",
+    "BBB",
+    " S ",
     " S "
   ],
   "result": {
