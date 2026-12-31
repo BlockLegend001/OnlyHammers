@@ -8,11 +8,11 @@ import java.util.Map;
 
 public class RadiusMap {
 
-    public static Map<Item, Integer> excavatorRadius = null;
+    public static Map<Item, Integer> hammerRadius = null;
 
     public static Map<Item, Integer> getHammerRadius() {
-        if (excavatorRadius == null) {
-            excavatorRadius = Map.ofEntries(
+        if (hammerRadius == null) {
+            hammerRadius = Map.ofEntries(
                     Map.entry(ModItems.WOODEN_HAMMER, ModConfigs.radiusWoodenHammer),
                     Map.entry(ModItems.STONE_HAMMER, ModConfigs.radiusStoneHammer),
                     Map.entry(ModItems.COPPER_HAMMER, ModConfigs.radiusCopperHammer),
@@ -26,6 +26,6 @@ public class RadiusMap {
                     Map.entry(ModItems.NETHERITE_HAMMER, ModConfigs.radiusNetheriteHammer)
             );
         }
-        return excavatorRadius;
+        return hammerRadius;
     }
 }
