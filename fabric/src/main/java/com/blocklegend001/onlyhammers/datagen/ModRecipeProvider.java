@@ -138,7 +138,7 @@ public class ModRecipeProvider extends FabricRecipeProvider  {
                                 ModItems.NETHERITE_HAMMER
                         )
                         .unlocks("has_netherite_ingot", has(Items.NETHERITE_INGOT))
-                        .save(output, String.valueOf(Identifier.fromNamespaceAndPath(Constants.MOD_ID, "netherite_excavator")));
+                        .save(output, String.valueOf(Identifier.fromNamespaceAndPath(Constants.MOD_ID, "netherite_hammer")));
             }
         };
     }

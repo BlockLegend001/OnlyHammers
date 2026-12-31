@@ -138,7 +138,7 @@ public class ModRecipeProvider extends RecipeProvider {
                         ModItems.NETHERITE_HAMMER
                 )
                 .unlocks(getHasName(Items.NETHERITE_INGOT), has(Items.NETHERITE_INGOT))
-                .save(this.output, String.valueOf(Identifier.fromNamespaceAndPath(Constants.MOD_ID, "netherite_excavator")));
+                .save(this.output, String.valueOf(Identifier.fromNamespaceAndPath(Constants.MOD_ID, "netherite_hammer")));
     }
 
     public static MultiRegistryBootstrap create() {

@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipes": "onlyhammers:netherite_excavator"
+        "recipes": "onlyhammers:netherite_hammer"
       },
       "trigger": "minecraft:recipe_unlocked"
     }
@@ -26,7 +26,7 @@
   ],
   "rewards": {
     "recipes": [
-      "onlyhammers:netherite_excavator"
+      "onlyhammers:netherite_hammer"
     ]
   }
 }
